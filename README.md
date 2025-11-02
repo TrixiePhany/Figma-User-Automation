@@ -45,7 +45,7 @@ On Windows
 2. Delete a User(Deprovisioning of the user)
 ```bash
 python runner.py --action deprovision --email leaving.user@example.com
-```bash
+```
 
 ### Steps to follow after seeting the enviornment: 
 Now:
