@@ -1,0 +1,51 @@
+login:
+  url: "https://www.figma.com/login"
+  email_selector: 'input[type="email"]'
+  password_selector: 'input[type="password"]'
+  submit_selector: 'button:has-text("Log in"), button:has-text("Continue")'
+
+nav:
+  to_members:
+    # Navigates to org members page; the intent layer can fall back to search if this path changes.
+    candidates:
+      - 'a:has-text("Admin")'
+      - 'a:has-text("Organization")'
+      - 'a:has-text("Members")'
+    fallback_search_terms:
+      - "Admin"
+      - "Organization"
+      - "Members"
+
+provision:
+  add_member_button_text:
+    - "Invite members"
+    - "Add members"
+    - "Invite people"
+  email_field_placeholders:
+    - "Email"
+    - "name@company.com"
+  role_dropdown_hints:
+    - "Role"
+    - "Set permissions"
+  success_texts:
+    - "Invitation sent"
+    - "Invited"
+    - "Added"
+  confirm_button_text:
+    - "Invite"
+    - "Send"
+
+deprovision:
+  search_user_placeholder:
+    - "Search members"
+    - "Search"
+  overflow_menu_text:
+    - "…"
+    - "More"
+  remove_user_text:
+    - "Remove from organization"
+    - "Remove"
+    - "Deactivate"
+  success_texts:
+    - "Removed"
+    - "Deactivated"
