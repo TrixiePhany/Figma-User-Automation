@@ -16,4 +16,9 @@ class Validator:
         seen = await self.exec.wait_for_any_text(success_texts, timeout=8000)
         snap = await self.audit("post-action")
         return (seen is not None, seen, snap)
+      
+    async def confirm_absence(self, absence_texts):
+        seen = await self.exec.wait_for_any_text(absence_texts, timeout=8000)
+        snap = await self.audit("post-action-absence-check")
+        return (seen is None, seen, snap)
 # (Validation of action success)

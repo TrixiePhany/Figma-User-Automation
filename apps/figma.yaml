@@ -49,3 +49,9 @@ deprovision:
   success_texts:
     - "Removed"
     - "Deactivated"
+  confirm_button_text:
+    - "Remove"
+    - "Confirm"
+  cancel_button_text:
+    - "Cancel"
+    - "Cancel"  

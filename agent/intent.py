@@ -30,7 +30,7 @@ class IntentLayer:
         return self._fallback_llm_input(html, placeholders)
 
     def _fallback_llm_locator(self, html, hints):
-        # Plug the AI model here (OpenAI, Gemini). Return a robust css/xpath.
+        # Plug the AI model here (OpenAI, Gemini). xpath/css same thing for now also 
         if hints.text_candidates:
             txt = hints.text_candidates[0]
             return f':is(button, a):has-text("{txt}")'
@@ -40,5 +40,9 @@ class IntentLayer:
         if placeholders:
             return f':is(input, textarea)[placeholder="{placeholders[0]}"]'
         return "input"
-
+    def _debug_llm_reasoning(self, prompt, response):
+        print("=== LLM Prompt ===")
+        print(prompt)
+        print("=== LLM Response ===")
+        print(response)
 # (LLM that reasons on DOM)
